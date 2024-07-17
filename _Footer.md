@@ -1,5 +1,6 @@
 # This is footer page of one-to-many relationship
 
+```PHP
 <?php
 
 namespace App\Models;
@@ -15,5 +16,6 @@ class Post extends Model
 
     public function user(){
         return $this->belongsTo(User::class);
+```
     }
 }
